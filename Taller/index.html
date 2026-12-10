@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller de Bicicletas | Reparación y Mantenimiento</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="inicio">
+
+  <!-- CABECERA E IDENTIDAD (Issue #1) -->
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenido">
+      <div class="marca">
+        <h1>Ciclos y Taller <span class="etiqueta-provisional">(Nombre provisional)</span></h1>
+        <p class="eslogan">Reparación, ajuste y mantenimiento de bicicletas</p>
+      </div>
+      <nav aria-label="Navegación principal">
+        <ul class="menu-navegacion">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Cómo trabajamos</a></li>
+          <li><a href="#tarifas">Tarifas orientativas</a></li>
+          <li><a href="#galeria">Ejemplos</a></li>
+          <li><a href="#proceso">Fases</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTADA / HERO -->
+    <section class="portada">
+      <div class="contenedor">
+        <h2>Pon a punto tu bicicleta para rodar con seguridad</h2>
+        <p>Reparamos pinchazos, ajustamos frenos y cambios, revisamos la transmisión y realizamos mantenimientos periódicos para uso urbano, paseo y montaña.</p>
+        <a href="#contacto" class="boton-principal">Pedir información o presupuesto</a>
+      </div>
+    </section>
+
+    <!-- BLOQUE PROMOCIONAL PREVENTIVO (Sin pop-ups ni descuentos inventados) -->
+    <aside class="aviso-preventivo" aria-label="Revisión preventiva antes de fiestas">
+      <div class="contenedor aviso-contenido">
+        <p><strong>Revisión preventiva antes de las fiestas:</strong> Comprueba frenos, presión de neumáticos, cadena y luces antes de los desplazamientos festivos o salidas de fin de semana.</p>
+        <a href="#contacto" class="boton-secundario">Consultar revisión</a>
+      </div>
+    </aside>
+
+    <!-- SERVICIOS AGRUPADOS POR ACTIVIDAD -->
+    <section id="servicios" class="seccion">
+      <div class="contenedor">
+        <h2>Servicios del taller</h2>
+        <p class="intro-seccion">Trabajamos con bicicletas urbanas, de paseo, gravel y MTB. *No se ofrecen servicios ni certificaciones técnicas no confirmados en el taller.</p>
+
+        <div class="grid-servicios">
+          <article class="tarjeta">
+            <h3>Ruedas y neumáticos</h3>
+            <p>Reparación de pinchazos, sustitución de cámaras y cubiertas, comprobación de presiones y centrado básico de ruedas.</p>
+          </article>
+
+          <article class="tarjeta">
+            <h3>Frenos</h3>
+            <p>Ajuste de tensiones, cambio de zapatas o pastillas desgastadas, purgado básico y revisión de discos para una frenada segura.</p>
+          </article>
+
+          <article class="tarjeta">
+            <h3>Transmisión y cambios</h3>
+            <p>Regulación de desviador y cambio trasero, limpieza y engrase de cadena, y sustitución de cadena, piñones o platos según desgaste.</p>
+          </article>
+
+          <article class="tarjeta">
+            <h3>Revisión y puesta a punto</h3>
+            <p>Inspección general de tornillería, dirección, pedaliers y accesorios para dejar la bicicleta lista para el uso diario.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESENTACIÓN Y HORARIOS -->
+    <section id="nosotros" class="seccion fondo-alterno">
+      <div class="contenedor">
+        <h2>Cómo trabajamos y a quién atendemos</h2>
+        <p>Atendemos a ciclistas urbanos, estudiantes, familias y aficionados que buscan un trato directo y claro. Explicamos el estado de cada pieza antes de cambiarla y trabajamos con cita o consulta previa para organizar los tiempos del taller.</p>
+
+        <div class="tabla-adaptable">
+          <table>
+            <caption>Horario orientativo de atención y recogida/visitas (Datos provisionales sujetos a confirmación)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Día / Franja</th>
+                <th scope="col">Atención y presupuestos</th>
+                <th scope="col">Recepción / Visitas programadas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Lunes a Viernes</th>
+                <td>09:00 – 19:00</td>
+                <td>09:30 – 18:30 (con aviso previo)</td>
+              </tr>
+              <tr>
+                <th scope="row">Sábados</th>
+                <td>10:00 – 13:30</td>
+                <td>Solo entregas y recogidas concertadas</td>
+              </tr>
+              <tr>
+                <th scope="row">Domingos y festivos</th>
+                <td>Cerrado (sin servicio 24 horas)</td>
+                <td>Cerrado</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TARIFAS ORIENTATIVAS -->
+    <section id="tarifas" class="seccion">
+      <div class="contenedor">
+        <h2>Tarifas de referencia</h2>
+        <p>Precios orientativos de mano de obra para reparaciones habituales. El coste final se confirma tras revisar la bicicleta y depende de los repuestos necesarios.</p>
+
+        <div class="tabla-adaptable">
+          <table>
+            <caption>Precios orientativos de ejemplo (No constituyen presupuesto definitivo)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Área</th>
+                <th scope="col">Trabajo habitual</th>
+                <th scope="col">Precio orientativo (Ejemplo)</th>
+                <th scope="col">Observaciones</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ruedas</td>
+                <td>Reparación de pinchazo o cambio de cámara</td>
+                <td>Desde 12 € (provisional)</td>
+                <td>Cámara o parche no incluidos si se requieren</td>
+              </tr>
+              <tr>
+                <td>Frenos</td>
+                <td>Ajuste de frenos y revisión de pastillas/zapatas</td>
+                <td>Desde 15 € (provisional)</td>
+                <td>Sustitución de pastillas o purgado aparte</td>
+              </tr>
+              <tr>
+                <td>Transmisión</td>
+                <td>Ajuste de cambios, limpieza y engrase de cadena</td>
+                <td>Desde 18 € (provisional)</td>
+                <td>Cambio de cadena o casete según estado</td>
+              </tr>
+              <tr>
+                <td>Mantenimiento</td>
+                <td>Revisión general de seguridad y ajuste básico</td>
+                <td>Desde 35 € (provisional)</td>
+                <td>Incluye comprobación de puntos clave</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA DE EJEMPLOS (En el orden exacto recibido) -->
+    <section id="galeria" class="seccion fondo-alterno">
+      <div class="contenedor">
+        <h2>Ejemplos de bicicletas y mantenimiento</h2>
+        <p class="nota-aviso">Nota: Las siguientes fotografías son imágenes ilustrativas aportadas para la práctica y no corresponden a reparaciones reales ejecutadas en el taller.</p>
+
+        <div class="grid-galeria">
+          <!-- 1. Primera imagen recibida -->
+          <figure class="tarjeta-galeria">
+            <img src="../images/image.png" alt="Bicicleta urbana de paseo negra con cesta delantera y neumático claro sobre la arena junto al mar">
+            <figcaption>
+              <strong>1. Bicicleta urbana y de paseo:</strong> Revisión de frenos, cubiertas, guardabarros y puesta a punto para trayectos diarios.
+              <small>Procedencia: Imagen ilustrativa proporcionada en la entrega (archivo <code>image.png</code>).</small>
+            </figcaption>
+          </figure>
+
+          <!-- 2. Segunda imagen recibida -->
+          <figure class="tarjeta-galeria">
+            <img src="../images/images (1).jpg" alt="Bicicleta de montaña negra con horquilla de suspensión y frenos de disco sobre fondo oscuro">
+            <figcaption>
+              <strong>2. Bicicleta MTB / montaña:</strong> Ajuste de transmisión, revisión de horquilla delantera y comprobación de discos de freno.
+              <small>Procedencia: Imagen ilustrativa proporcionada en la entrega (archivo <code>images (1).jpg</code>).</small>
+            </figcaption>
+          </figure>
+
+          <!-- 3. Tercera imagen recibida -->
+          <figure class="tarjeta-galeria">
+            <img src="../images/images (2).jpg" alt="Bicicleta de doble suspensión azul, negra y naranja con detalles verdes en las llantas y los puños">
+            <figcaption>
+              <strong>3. Bicicleta de doble suspensión:</strong> Comprobación de suspensiones, transmisión, ruedas y ajustes generales antes de rodar.
+              <small>Procedencia: Imagen ilustrativa proporcionada en la entrega (archivo <code>images (2).jpg</code>).</small>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FASES DEL SERVICIO -->
+    <section id="proceso" class="seccion">
+      <div class="contenedor">
+        <h2>¿Cómo funciona el servicio?</h2>
+        <ol class="lista-fases">
+          <li class="fase">
+            <span class="numero-fase">1</span>
+            <h3>Consulta</h3>
+            <p>Nos cuentas qué problema notas en la bicicleta o qué revisión necesitas por teléfono o mediante el formulario.</p>
+          </li>
+          <li class="fase">
+            <span class="numero-fase">2</span>
+            <h3>Valoración o visita</h3>
+            <p>Revisamos el estado de la bicicleta y acordamos cómo gestionarla (recepción en el taller o visita/desplazamiento si aplica).</p>
+          </li>
+          <li class="fase">
+            <span class="numero-fase">3</span>
+            <h3>Presupuesto</h3>
+            <p>Te indicamos una estimación clara de la mano de obra y las piezas antes de realizar la reparación.</p>
+          </li>
+          <li class="fase">
+            <span class="numero-fase">4</span>
+            <h3>Realización del trabajo</h3>
+            <p>Efectuamos el ajuste o reparación y comprobamos que frenos, cambios y ruedas funcionen correctamente.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACTO Y COBERTURA -->
+    <section id="contacto" class="seccion fondo-alterno">
+      <div class="contenedor grid-contacto">
+        <div class="info-contacto">
+          <h2>Contacto y zona de cobertura</h2>
+          <p>Atendemos consultas para el barrio y zonas cercanas. Si necesitas consultar desplazamientos puntuales o recogidas en tu zona, indícalo en el mensaje.</p>
+          <ul class="datos-ficticios">
+            <li><strong>Teléfono (dato ficticio de ejemplo):</strong> 600 000 000</li>
+            <li><strong>Correo electrónico (ejemplo):</strong> contacto@taller-bicis-ejemplo.invalid</li>
+            <li><strong>Ubicación / Zona (provisional):</strong> Zona local por confirmar en issue #1</li>
+          </ul>
+        </div>
+
+        <form class="formulario-contacto" action="#contacto" method="get">
+          <h3>Pedir información</h3>
+          <p class="nota-aviso">Formulario de demostración (no reserva citas ni envía pedidos reales).</p>
+
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Marc Soler" required>
+          </div>
+
+          <div class="campo">
+            <label for="zona">Barrio o zona</label>
+            <input type="text" id="zona" name="zona" placeholder="Ej. Zona centro / alrededores" required>
+          </div>
+
+          <div class="campo">
+            <label for="tipo">Tipo de consulta</label>
+            <select id="tipo" name="tipo">
+              <option value="ruedas">Pinchazo, cubierta o rueda</option>
+              <option value="frenos-cambios">Ajuste de frenos o cambios</option>
+              <option value="revision">Revisión preventiva o mantenimiento</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Descripción de la bicicleta o avería</label>
+            <textarea id="mensaje" name="mensaje" rows="3" placeholder="Ej. La cadena salta al cambiar de marcha"></textarea>
+          </div>
+
+          <button type="submit" class="boton-principal">Enviar consulta de ejemplo</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- BOTÓN VOLVER ARRIBA SIN JS -->
+  <a href="#inicio" class="volver-arriba" aria-label="Volver al inicio de la página">↑ Subir</a>
+
+  <!-- PIE DE PÁGINA (Sin datos de taller de automóviles) -->
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <div>
+        <strong>Ciclos y Taller (Nombre provisional)</strong>
+        <p>Reparación y mantenimiento de bicicletas. Teléfono ficticio: 600 000 000.</p>
+      </div>
+      <ul class="enlaces-pie">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#tarifas">Tarifas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
